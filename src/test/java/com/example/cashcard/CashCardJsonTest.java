@@ -28,7 +28,6 @@ private JacksonTester<CashCard> json;
              .isEqualTo(123.45);
 
     }
-
     
 }
 
